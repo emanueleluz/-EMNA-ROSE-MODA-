@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMNA ROSE - Moda de Classe Alta</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="black text-gray-900 font-sans">
+
+  <!-- Header / Logo -->
+  <header class="gray shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl px-4 py-4 flex justify-between items-center">
+      <!-- Logo + Nome -->
+      <div class="flex items-center space-x-4">
+        <img src="img/emma_rose_moda_logo_reto.png" alt="" class="h-10">
+        <h1 class="text-3xl font-bold" style="font-family: 'Quicksand', sans-serif; color: #8B4513;">EMNA ROSE</h1>
+      </div>
+      <!-- Botão Carrinho -->
+      <button id="openCart" class="relative bg-black px-4 py-2 rounded" style="color: #8B4513;">
+        Carrinho 
+        <span id="cartCount" class="absolute top-0 right-0 -mt-2 -mr-2 bg-black rounded-full text-xs px-2 text-white">0</span>
+      </button>
+      
+      
+    </div>
+  </header>
+
+  <!-- Carrossel -->
+  <section class="relative overflow-hidden bg-black text-white">
+    <div id="carousel" class="flex transition-all duration-500">
+      <div class="min-w-full h-15 object-contain bg-cover bg-center flex items-center justify-center text-2xl font-bold" style="background-image: url('img/emma_rose_moda_logo.png');">
+    
+      
+       
+      </div>
+      <div class="min-w-full h-64 flex items-center justify-center text-2xl font-bold" style="background-color:  #8B4513;">
+        Lançamento Exclusivo - Luxo Feminino
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Produtos -->
+<main class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+    <!-- Produto 1 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Vestido Elegante.webp" alt="Vestido Luxo" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Vestido Elegante</h2>
+      <p class="text-gray-600">R$ 980,00</p>
+      <button onclick="addToCart('Vestido Elegante', 980)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 2 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Vestidos Social.jpg" alt="Blazer de Seda" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Vestidos Social</h2>
+      <p class="text-gray-600">R$ 1.450,00</p>
+      <button onclick="addToCart('Blazer de Seda', 1450)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 3 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Blazer de Social.jpg" alt="Conjunto Premium" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Blazer de Social</h2>
+      <p class="text-gray-600">R$ 1.900,00</p>
+      <button onclick="addToCart('Conjunto Premium', 2300)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  </main>
+  
+  <main class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+    <!-- Produto 4 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Conjunto Elegante.jpg" alt="Vestido Luxo" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Conjunto Elegante</h2>
+      <p class="text-gray-600">R$ 980,00</p>
+      <button onclick="addToCart('Vestido Elegante', 980)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 5 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Vestido Leve.jpg" alt="Blazer de Seda" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Vestido Leve</h2>
+      <p class="text-gray-600">R$ 1.450,00</p>
+      <button onclick="addToCart('Blazer de Seda', 1450)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 6 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/VESTIDO DE GESTANDE ].webp" alt="Conjunto Premium" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Vestidos de Gestantes</h2>
+      <p class="text-gray-600">R$ 1.900,00</p>
+      <button onclick="addToCart('Conjunto Premium', 2300)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  </main>
+  
+  <main class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+    <!-- Produto 7 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Blusa Social.webp" alt="Vestido Luxo" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Blusa Social</h2>
+      <p class="text-gray-600">R$ 980,00</p>
+      <button onclick="addToCart('Vestido Elegante', 980)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 8 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Calça Social.webp" alt="Blazer de Seda" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Calça Social</h2>
+      <p class="text-gray-600">R$ 1.450,00</p>
+      <button onclick="addToCart('Blazer de Couro', 1450)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  
+    <!-- Produto 9 -->
+    <div class="bg-white shadow rounded-lg p-4">
+      <img src="img/Saltos.jpg" alt="Conjunto Premium" class="w-full h-64 object-cover rounded">
+      <h2 class="text-xl font-semibold mt-4">Saltos</h2>
+      <p class="text-gray-600">R$ 1.900,00</p>
+      <button onclick="addToCart('Conjunto Premium', 2300)" class="mt-4 px-4 py-2 rounded w-full" style="background-color: #8B4513; color: #D2B48C;">
+        Comprar
+      </button>
+    </div>
+  </main>
+  
+
+  <!-- Carrinho Modal -->
+  <div id="cartModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-6 w-full max-w-md">
+      <h3 class="text-xl font-bold mb-4">Seu Carrinho</h3>
+      <ul id="cartItems" class="mb-4"></ul>
+      <p class="font-semibold">Total: R$ <span id="cartTotal">0</span></p>
+      <div class="flex justify-end mt-4">
+        <button onclick="closeCart()" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script>
+ <!-- Script -->
+
+  // Carrossel Automático
+  const carousel = document.getElementById('carousel');
+  let index = 0;
+  const slides = carousel.children.length;
+
+  setInterval(() => {
+    index = (index + 1) % slides;
+    carousel.style.transform = `translateX(-${index * 100}%)`;
+  }, 4000);
+
+  // Carrinho de Compras
+  let cart = [];
+
+  function addToCart(nome, preco) {
+    cart.push({ nome, preco });
+    updateCartCount();
+    alert(`${nome} adicionado ao carrinho!`);
+  }
+
+  function updateCartCount() {
+    const countEl = document.getElementById('cartCount');
+    countEl.textContent = cart.length;
+  }
+
+  function openCart() {
+    const cartItems = document.getElementById('cartItems');
+    const cartModal = document.getElementById('cartModal');
+    const cartTotal = document.getElementById('cartTotal');
+
+    cartItems.innerHTML = ''; // Limpa a lista
+
+    let total = 0;
+
+    if (cart.length === 0) {
+      cartItems.innerHTML = '<li class="text-gray-500">Seu carrinho está vazio.</li>';
+    } else {
+      cart.forEach(item => {
+        const li = document.createElement('li');
+        li.className = "mb-2";
+        li.textContent = `${item.nome} - R$ ${item.preco.toFixed(2)}`;
+        cartItems.appendChild(li);
+        total += item.preco;
+      });
+    }
+
+    cartTotal.textContent = total.toFixed(2);
+
+    // Exibe o modal
+    cartModal.classList.remove('hidden');
+    cartModal.classList.add('flex');
+  }
+
+  function closeCart() {
+    const cartModal = document.getElementById('cartModal');
+    cartModal.classList.remove('flex');
+    cartModal.classList.add('hidden');
+  }
+
+  // Event Listener para botão de abrir carrinho{
+    document.getElementById('openCart').addEventListener('click', openCart)
+ 
+  
+</script>
+
+
+</body>
+</html>
